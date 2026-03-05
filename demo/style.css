@@ -1,0 +1,15 @@
+body{
+font-family: Arial;
+text-align:center;
+padding:40px;
+}
+
+textarea{
+width:400px;
+height:120px;
+}
+
+button{
+padding:10px;
+margin-top:10px;
+}
